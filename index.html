@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инфографика: План Доминирования для BerryLink</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #bc5090, #ff6361, #ffa600);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .initiative-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .initiative-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-[#003f5c] text-white text-center py-16 px-4">
+        <h1 class="text-4xl md:text-6xl font-black uppercase tracking-wider">План Доминирования</h1>
+        <p class="mt-4 text-xl md:text-2xl font-light max-w-4xl mx-auto">Мы не выводим бренды на рынок. <span class="font-bold gradient-text bg-clip-text text-transparent bg-gradient-to-r from-[#ff6361] to-[#ffa600]">Мы приводим их к доминированию.</span></p>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+
+        <section class="text-center mb-20">
+            <h2 class="text-3xl font-bold text-[#003f5c] mb-4">Наше Предложение: Ваш Российский Штаб</h2>
+            <p class="max-w-3xl mx-auto text-lg text-gray-600 mb-8">Мы предлагаем не услуги. Мы предлагаем стать вашим **"Аутсорс-подразделением 'Россия' под ключ"**. Я выступаю в роли вашего удаленного, но полностью ответственного **"Генерального Директора по России"**, который берет на себя всю ответственность за построение вашего бизнеса здесь.</p>
+            <div class="bg-white rounded-lg shadow-xl p-8 flex flex-col md:flex-row items-center justify-center gap-8">
+                <div class="text-center">
+                    <p class="text-6xl">🇰🇷</p>
+                    <p class="font-bold mt-2 text-xl">BerryLink HQ (Корея)</p>
+                    <p class="text-gray-500">Продукт и Глобальная Стратегия</p>
+                </div>
+                <div class="text-5xl font-light text-gray-300 transform rotate-90 md:rotate-0">→</div>
+                <div class="text-center bg-gradient-to-r from-[#58508d] to-[#003f5c] text-white p-8 rounded-xl shadow-lg">
+                    <p class="text-6xl">🇷🇺</p>
+                    <p class="font-bold mt-2 text-2xl">Ваш Российский Штаб</p>
+                    <p class="opacity-80">(Под моим руководством)</p>
+                </div>
+                 <div class="text-5xl font-light text-gray-300 transform rotate-90 md:rotate-0">→</div>
+                <div class="text-center">
+                    <p class="text-6xl">🏆</p>
+                    <p class="font-bold mt-2 text-xl">Доминирование на Рынке</p>
+                    <p class="text-gray-500">Прибыль и Рост</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-xl p-6 md:p-10 mb-20">
+            <h2 class="text-3xl font-bold text-center text-[#003f5c] mb-12">Наши Стратегические Инициативы</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="initiative-card bg-gray-50 rounded-lg p-6 border-l-4 border-[#bc5090]">
+                    <div class="flex items-center">
+                        <p class="text-4xl mr-4">🛡️</p>
+                        <h3 class="text-2xl font-bold text-[#bc5090]">"Щит Экспертов"</h3>
+                    </div>
+                    <p class="mt-4 text-gray-600">Мы создадим "Экспертный Совет NE:AR" из российских нутрициологов для получения официального одобрения, построив непробиваемый щит доверия для продукта "Inner Beauty".</p>
+                </div>
+                <div class="initiative-card bg-gray-50 rounded-lg p-6 border-l-4 border-[#ff6361]">
+                    <div class="flex items-center">
+                        <p class="text-4xl mr-4">⚡</p>
+                        <h3 class="text-2xl font-bold text-[#ff6361]">"Быстрый Путь в 'Л'Этуаль'"</h3>
+                    </div>
+                    <p class="mt-4 text-gray-600">Мы разработаем эксклюзивную кампанию для ритейлеров, чтобы сократить время выхода на полки с 18 до 6-8 месяцев, продавая им готовый поток покупателей.</p>
+                </div>
+                <div class="initiative-card bg-gray-50 rounded-lg p-6 border-l-4 border-[#ffa600]">
+                    <div class="flex items-center">
+                        <p class="text-4xl mr-4">🐉</p>
+                        <h3 class="text-2xl font-bold text-[#ffa600]">"Укрощение Гидры"</h3>
+                    </div>
+                    <p class="mt-4 text-gray-600">Мы превратим вашу сеть из 600 блогеров в дисциплинированную и измеримую машину продаж под моим единым руководством в России, адаптируя глобальный посыл звезд под локальные триггеры.</p>
+                </div>
+                <div class="initiative-card bg-gray-50 rounded-lg p-6 border-l-4 border-[#58508d]">
+                    <div class="flex items-center">
+                        <p class="text-4xl mr-4">🎯</p>
+                        <h3 class="text-2xl font-bold text-[#58508d]">"Демонтаж Конкурентов"</h3>
+                    </div>
+                    <p class="mt-4 text-gray-600">Мы проведем глубокий анализ топ-5 конкурентов для построения стартовой кампании, наносящей точечные удары по их слабым местам.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center text-[#003f5c] mb-12">Наше Нечестное Преимущество</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                <div class="lg:col-span-2 bg-white rounded-lg shadow-xl p-8">
+                    <h3 class="text-2xl font-bold text-center mb-6">"Триада Захвата Рынка"</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <p class="text-4xl mr-4">🔬</p>
+                            <div>
+                                <h4 class="font-bold text-lg">"Лаборатория"</h4>
+                                <p class="text-gray-600">Наш опыт в бьюти-салоне дает реальные данные о том, за что платит российский клиент.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <p class="text-4xl mr-4">🏭</p>
+                            <div>
+                                <h4 class="font-bold text-lg">"Контент-Завод"</h4>
+                                <p class="text-gray-600">Наша система создания контента, отработанная на брендах с оборотом $12М/месяц.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <p class="text-4xl mr-4">🚀</p>
+                            <div>
+                                <h4 class="font-bold text-lg">"Скоростное Шоссе"</h4>
+                                <p class="text-gray-600">Наша сеть топ-продавцов на маркетплейсах, готовая бороться за ваш продукт.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-xl p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-4">Наша Экспертиза: Открытие "Второго Дыхания"</h3>
+                    <p class="text-gray-600 mb-6">Кейс Dr. Clo (Глобальный Чемпион в Стагнации)</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center border-t pt-6">
+                        <div>
+                            <p class="text-gray-500 font-bold">ПРОБЛЕМА</p>
+                            <p class="text-5xl font-black gradient-text my-2">14 млн</p>
+                            <p class="text-md font-semibold">мировых продаж в пандемию</p>
+                            <p class="mt-2 text-gray-600">Но после этого рост остановился. Бренд не знал, где найти новых покупателей.</p>
+                        </div>
+                        <div class="border-t md:border-t-0 md:border-l pt-4 md:pt-0 md:pl-4">
+                            <p class="text-gray-500 font-bold">НАШЕ РЕШЕНИЕ</p>
+                            <p class="text-5xl my-2">📈</p>
+                            <p class="text-md font-semibold">Новые Каналы Сбыта</p>
+                            <p class="mt-2 text-gray-600">Мы нашли для них партнеров в России и продолжаем открывать новые рынки по всему миру.</p>
+                        </div>
+                    </div>
+                    <p class="mt-8 text-gray-800 font-bold bg-gray-200 p-3 rounded-lg">**Мы специализируемся на том, чтобы открывать второе дыхание для успешных брендов.**</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="bg-white rounded-lg shadow-xl p-6 md:p-10 mb-20">
+            <h2 class="text-3xl font-bold text-center text-[#003f5c] mb-12">Наша Бизнес-Модель: Партнерство</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                <div class="bg-gray-50 rounded-lg p-8 border-t-4 border-[#ff6361]">
+                    <p class="font-bold text-gray-500">ЭТАП 1</p>
+                    <h3 class="text-2xl font-bold my-2 text-[#ff6361]">Стратегический Запуск</h3>
+                    <p class="text-5xl font-black my-4">3</p>
+                    <p class="text-xl font-bold mb-2">Месяца</p>
+                    <p class="text-gray-600">Платный этап с фиксированным бюджетом, где мы финализируем стратегию, адаптируем маркетинг и обеспечиваем первые результаты.</p>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-8 border-t-4 border-[#ffa600]">
+                    <p class="font-bold text-gray-500">ЭТАП 2</p>
+                    <h3 class="text-2xl font-bold my-2 text-[#ffa600]">Рост и Управление</h3>
+                    <p class="text-5xl font-black my-4">%</p>
+                    <p class="text-xl font-bold mb-2">от Прибыли/Оборота</p>
+                    <p class="text-gray-600">После успешного запуска мы переходим на долгосрочную модель, где наш успех напрямую привязан к вашему.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-xl p-6 md:p-10 mb-20">
+            <h2 class="text-3xl font-bold text-center text-[#003f5c] mb-12">Предварительный План Действий: Ваши Результаты за 90 Дней</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-[#bc5090]">
+                    <p class="text-4xl mb-4">🎯</p>
+                    <h3 class="text-xl font-bold text-[#bc5090]">Месяц 1: Стратегический Фундамент</h3>
+                    <ul class="mt-4 space-y-2 text-gray-600 list-disc list-inside">
+                        <li>**Вы получаете "План Доминирования":** аудит конкурентов, фин. модель и стратегия для NE:AR.</li>
+                        <li>**Вы получаете "Золотой Список":** 20+ K-pop инфлюенсеров и 5+ нутрициологов, готовых к работе.</li>
+                        <li>**Мы инициируем** процесс сертификации продукта для российского рынка.</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-[#ff6361]">
+                    <p class="text-4xl mb-4">📢</p>
+                    <h3 class="text-xl font-bold text-[#ff6361]">Месяц 2: Создание Спроса</h3>
+                    <ul class="mt-4 space-y-2 text-gray-600 list-disc list-inside">
+                        <li>**Запуск "Щита Экспертов":** Получаем первые рекомендации от российских нутрициологов.</li>
+                        <li>**Активация "Контент-Завода":** Первая волна аутентичного контента от инфлюенсеров.</li>
+                        <li>**Вы видите** реальный интерес рынка к вашему продукту.</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-[#ffa600]">
+                    <p class="text-4xl mb-4">💰</p>
+                    <h3 class="text-xl font-bold text-[#ffa600]">Монетизация и Сделки</h3>
+                    <ul class="mt-4 space-y-2 text-gray-600 list-disc list-inside">
+                        <li>**Мы начинаем переговоры** с топ-селлерами из нашей сети "Скоростного Шоссе".</li>
+                        <li>**Мы готовим** коммерческое предложение для "Л'Этуаль", основанное на реальных данных.</li>
+                        <li>**Вы получаете** первые предзаказы или подписанное письмо о намерениях (LOI).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center text-[#003f5c] mb-12">Ключевое Различие: Дистрибьютор vs. Партнер по Доминированию</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-xl p-8 border-b-8 border-gray-300">
+                    <h3 class="text-2xl font-bold text-center text-gray-500 mb-6">Обычный Дистрибьютор</h3>
+                    <div class="text-center">
+                        <p class="text-6xl">📚</p>
+                        <p class="font-bold text-xl mt-4">Портфель из 50+ Брендов</p>
+                    </div>
+                    <ul class="mt-6 space-y-3 text-gray-600">
+                        <li class="flex"><span class="mr-2 text-red-500">✖️</span> <strong>Цель:</strong> Продать как можно больше товаров из своего каталога.</li>
+                        <li class="flex"><span class="mr-2 text-red-500">✖️</span> <strong>Фокус:</strong> Распределен между десятками брендов.</li>
+                        <li class="flex"><span class="mr-2 text-red-500">✖️</span> <strong>Результат:</strong> Ваш бренд — лишь одна из строчек в прайс-листе.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg shadow-xl p-8 border-b-8 border-[#ff6361]">
+                    <h3 class="text-2xl font-bold text-center text-[#003f5c] mb-6">Ваш Российский Штаб (Мы)</h3>
+                    <div class="text-center">
+                        <p class="text-6xl">🎯</p>
+                        <p class="font-bold text-xl mt-4">100% Фокус на Вашем Бренде</p>
+                    </div>
+                    <ul class="mt-6 space-y-3 text-gray-600">
+                        <li class="flex"><span class="mr-2 text-green-500">✔️</span> <strong>Цель:</strong> Сделать ВАШ бренд лидером рынка.</li>
+                        <li class="flex"><span class="mr-2 text-green-500">✔️</span> <strong>Фокус:</strong> 100% наших ресурсов и экспертизы направлены на ваш успех.</li>
+                        <li class="flex"><span class="mr-2 text-green-500">✔️</span> <strong>Результат:</strong> Мы — ваш эксклюзивный партнер, который думает только о вашем росте.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#003f5c] mb-8">Результат: Стандартный Запуск vs. План Доминирования</h2>
+            <div class="bg-white rounded-lg shadow-xl p-6">
+                <div class="chart-container">
+                    <canvas id="comparisonChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#003f5c] text-white text-center py-10 px-4">
+        <h2 class="text-3xl font-bold">Мы ищем одного чемпиона в этом квартале.</h2>
+        <p class="mt-2 text-lg">Давайте сделаем им BerryLink.</p>
+        <a href="#" class="mt-6 inline-block bg-gradient-to-r from-[#ff6361] to-[#ffa600] text-white font-bold py-3 px-8 rounded-lg text-lg hover:opacity-90 transition-opacity">Начать Доминировать</a>
+    </footer>
+
+    <script>
+        const wrapLabel = (label, maxWidth = 16) => {
+            if (label.length <= maxWidth) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).length > maxWidth && currentLine.length > 0) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    currentLine += (currentLine.length === 0 ? '' : ' ') + word;
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+
+        const sharedTooltipOptions = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            }
+        };
+        
+        const comparisonCtx = document.getElementById('comparisonChart').getContext('2d');
+        const comparisonLabels = ['Время выхода в "Л\'Этуаль"', 'Доверие к бренду', 'ROI первого года'];
+        new Chart(comparisonCtx, {
+            type: 'bar',
+            data: {
+                labels: comparisonLabels.map(l => wrapLabel(l)),
+                datasets: [{
+                    label: 'Стандартный Запуск',
+                    data: [18, 20, 50],
+                    backgroundColor: '#cccccc',
+                    borderColor: '#999999',
+                    borderWidth: 1
+                }, {
+                    label: 'План Доминирования',
+                    data: [8, 90, 300],
+                    backgroundColor: '#ff6361',
+                    borderColor: '#bc5090',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            callback: function(value, index) {
+                                return index === 0 ? value + ' мес.' : value + '%';
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    title: {
+                        display: true,
+                        text: 'Сравнение подходов к запуску на российском рынке'
+                    },
+                    tooltip: sharedTooltipOptions.plugins.tooltip
+                }
+            }
+        });
+    </script>
+</body>
+</html>
